@@ -37,6 +37,7 @@ declare module '@apiverve/minimumwage' {
       federalDifference: number | null;
       annualIncome40Hrs: number | null;
       note:              null;
+      regionalRates:     null;
       formatted:         Formatted;
   }
   
