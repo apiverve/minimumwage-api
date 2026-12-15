@@ -68,6 +68,9 @@ namespace APIVerve.API.MinimumWage
         [JsonProperty("note")]
         public object Note { get; set; }
 
+        [JsonProperty("regionalRates")]
+        public object RegionalRates { get; set; }
+
         [JsonProperty("formatted")]
         public Formatted Formatted { get; set; }
     }
