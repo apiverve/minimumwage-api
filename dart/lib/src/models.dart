@@ -68,6 +68,7 @@ class MinimumwageData {
   num? federalDifference;
   num? annualIncome40hrs;
   dynamic note;
+  dynamic regionalRates;
   MinimumwageDataFormatted? formatted;
 
   MinimumwageData({
@@ -83,6 +84,7 @@ class MinimumwageData {
     this.federalDifference,
     this.annualIncome40hrs,
     this.note,
+    this.regionalRates,
     this.formatted,
   });
 
@@ -99,6 +101,7 @@ class MinimumwageData {
       federalDifference: json['federalDifference'],
       annualIncome40hrs: json['annualIncome40hrs'],
       note: json['note'],
+      regionalRates: json['regionalRates'],
       formatted: json['formatted'] != null ? MinimumwageDataFormatted.fromJson(json['formatted']) : null,
     );
 }

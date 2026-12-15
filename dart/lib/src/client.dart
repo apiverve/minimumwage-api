@@ -49,8 +49,8 @@ final _formatPatterns = {
 /// For more information, visit: https://apiverve.com/marketplace/minimumwage?utm_source=dart&utm_medium=referral&utm_content=readme
 ///
 /// Parameters:
-/// * [state] (required) - 2-letter state code (e.g., CA, NY) [minLength: 2, maxLength: 2]
-/// * [year] - Year to get minimum wage for (e.g., 2020). Defaults to current year.
+/// * [state] (required) - 2-letter state code (e.g., CA, NY) or the full state name (e.g., Montana) [minLength: 2, maxLength: 30]
+/// * [year] - Year to get minimum wage for (e.g., 2020). Defaults to current year. Next year returns the rate enacted for January 1.
 class MinimumwageClient {
   final String apiKey;
   final String baseUrl;
@@ -58,7 +58,7 @@ class MinimumwageClient {
 
   /// Validation rules for parameters.
   static final Map<String, ValidationRule> _validationRules = <String, ValidationRule>{
-    'state': ValidationRule(type: 'string', required: true, minLength: 2, maxLength: 2),
+    'state': ValidationRule(type: 'string', required: true, minLength: 2, maxLength: 30),
     'year': ValidationRule(type: 'number', required: false),
   };
 
