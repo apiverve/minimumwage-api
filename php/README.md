@@ -84,6 +84,7 @@ $client = new Client(
     "federalDifference": 9.65,
     "annualIncome40hrs": 35152,
     "note": null,
+    "regionalRates": null,
     "formatted": {
       "minimumWage": "$16.90/hr",
       "annualIncome": "$35,152.00"
